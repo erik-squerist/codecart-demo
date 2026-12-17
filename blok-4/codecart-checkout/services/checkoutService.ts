@@ -88,6 +88,7 @@ export class CheckoutService {
    */
   async validateAndCheckout(input: CheckoutInput): Promise<OrderConfirmation> {
     // TODO: Bouw hier zelfstandig de volledige asynchrone checkout-stroom (met try / catch)!
+    console.log('Hello world')
     return {
       orderNumber: 'N/A',
       paidAmount: 0,
